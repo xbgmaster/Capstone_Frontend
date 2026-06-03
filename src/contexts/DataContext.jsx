@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { ROLES } from '../data/seed.js';
+import { ROLES } from '../data/roles.js';
 import { useAuth } from './AuthContext.jsx';
 import {
   adminApi,

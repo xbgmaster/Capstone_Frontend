@@ -4,7 +4,7 @@ import { Building2, HardHat } from 'lucide-react';
 import AuthShell from './AuthShell.jsx';
 import { useAuth } from '../../contexts/AuthContext.jsx';
 import { useToast } from '../../contexts/NotificationContext.jsx';
-import { ROLES } from '../../data/seed.js';
+import { ROLES } from '../../data/roles.js';
 
 const PROVINCES = ['', 'AB', 'BC', 'MB', 'NB', 'NL', 'NS', 'NT', 'NU', 'ON', 'PE', 'QC', 'SK', 'YT'];
 

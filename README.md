@@ -61,6 +61,7 @@ jobnet/
     ├── index.css               # Tailwind base + component classes
     ├── data/
     │   └── seed.js             # Seed users, companies, jobs, apps, reviews
+        └── roles.js            # roles
     ├── contexts/
     │   ├── DataContext.jsx     # In-memory store + CRUD + localStorage persistence
     │   ├── AuthContext.jsx     # login / register / logout / current user
