@@ -1,7 +1,7 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
 import AppLayout from './components/layout/AppLayout.jsx';
 import RoleGuard from './components/auth/RoleGuard.jsx';
-import { ROLES } from './data/seed.js';
+import { ROLES } from './data/roles.js';
 
 import LandingPage from './pages/public/LandingPage.jsx';
 import HowItWorksPage from './pages/public/HowItWorksPage.jsx';
